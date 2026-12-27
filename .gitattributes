@@ -1,0 +1,5 @@
+*.deb binary
+*.gz binary
+InRelease -text
+Release -text
+Packages -text

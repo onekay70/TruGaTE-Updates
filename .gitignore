@@ -1,0 +1,8 @@
+*.key
+*.pem
+*.gpg
+*.asc
+.env*
+*.zip
+*.iso
+*.log
