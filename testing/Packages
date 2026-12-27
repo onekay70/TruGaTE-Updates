@@ -1,0 +1,50 @@
+Package: trugate-care
+Version: 22.1-2
+Architecture: all
+Maintainer: TruGaTE OS <maintainer@trugate.invalid>
+Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-3.0, apt, pkexec
+Suggests: unattended-upgrades
+Filename: ./trugate-care_22.1-2_all.deb
+Size: 10180
+MD5sum: 3540f8684043c5e3027d46c7c2c813a3
+SHA1: 79623801b0dbd2d1ff169cc4766e8ca50aa09d43
+SHA256: 6394a59741f56b2e695e2e2ab80a47bbd0d0a3a64d71998c2e327ed99fce5098
+Description: TruGaTE desktop maintenance and recovery console
+ On-demand local diagnostics and settings recovery for TruGaTE OS.
+
+Package: trugate-health
+Version: 22.1-2
+Architecture: all
+Maintainer: TruGaTE OS <maintainer@trugate.invalid>
+Depends: python3 (>= 3.11), python3-gi
+Filename: ./trugate-health_22.1-2_all.deb
+Size: 26412
+MD5sum: 17c3434af2b989bab357e26a28fe2570
+SHA1: 92daef847767502cb6d12ea4fd42cbaa2c124b6b
+SHA256: fae367635a3c4a1fe5958272c633ff984f70c93b10d091aeb0f981ded8cb9721
+Description: TruGaTE OS DEV Edition trugate-health component
+
+Package: trugate-settings
+Version: 22.1-2
+Architecture: all
+Maintainer: TruGaTE OS <maintainer@trugate.invalid>
+Depends: python3 (>= 3.11), python3-gi
+Filename: ./trugate-settings_22.1-2_all.deb
+Size: 48240
+MD5sum: 124382246a266e82ed71dee36ca3e831
+SHA1: f7100406ba9f6352c245476f38fbecf5b2264958
+SHA256: 4e2aca9782bc63e2d55f22ae3a354812eedf9f4bce73abcb22e65ab010a7fb18
+Description: TruGaTE OS DEV Edition trugate-settings component
+
+Package: trugate-widgets
+Version: 22.1-2
+Architecture: all
+Maintainer: TruGaTE OS <maintainer@trugate.invalid>
+Depends: python3 (>= 3.11), python3-gi
+Filename: ./trugate-widgets_22.1-2_all.deb
+Size: 10624
+MD5sum: 860fa9d814a81935737f208cb3465339
+SHA1: e7d1c2952cd13ef01c772704358ca1b6fc6ed366
+SHA256: 6443925ed63953b0b90a6641b3161925a01e6af3a9cc8d5b2a101b8187611679
+Description: TruGaTE OS DEV Edition trugate-widgets component
+

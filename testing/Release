@@ -1,0 +1,9 @@
+Origin: TruGaTE
+Label: TruGaTE testing
+Version: 2
+Date: Sun, 27 Dec 2026 19:49:54 GMT
+Valid-Until: Tue, 26 Jan 2027 19:49:54 GMT
+Architectures: amd64 all
+SHA256:
+ 97f634ca5708e32654d4879b79dbd317bc79dbae32b0bbef7178cae59611bc95 1836 Packages
+ 41d2be8d82b4d86c916fa1bb5a100dd3349dc5d516f5993087bdaa005dedb899 771 Packages.gz
