@@ -1,14 +1,14 @@
 Package: trugate-care
-Version: 22.1-2
+Version: 22.1-3
 Architecture: all
 Maintainer: TruGaTE OS <maintainer@trugate.invalid>
 Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-3.0, apt, pkexec
 Suggests: unattended-upgrades
-Filename: ./trugate-care_22.1-2_all.deb
+Filename: ./trugate-care_22.1-3_all.deb
 Size: 10180
-MD5sum: 3540f8684043c5e3027d46c7c2c813a3
-SHA1: 79623801b0dbd2d1ff169cc4766e8ca50aa09d43
-SHA256: 6394a59741f56b2e695e2e2ab80a47bbd0d0a3a64d71998c2e327ed99fce5098
+MD5sum: dd17bb55b3beece5cdf1e3ec0bd9c33b
+SHA1: 299cf602aec5b77d285506d698e53813cacf30d9
+SHA256: 2661e7e8cef4fc581ee9e681beceb4b55a9cf0526991c618226842bd1d0e41dd
 Description: TruGaTE desktop maintenance and recovery console
  On-demand local diagnostics and settings recovery for TruGaTE OS.
 
